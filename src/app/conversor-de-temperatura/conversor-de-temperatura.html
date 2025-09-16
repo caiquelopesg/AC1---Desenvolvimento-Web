@@ -1,0 +1,20 @@
+<div class="row">
+  <div class="col-12">
+    <label class="form-label">Temperatura em °C</label>
+    <input type="number" class="form-control" [(ngModel)]="celsius">
+  </div>
+
+  <div class="col-12 mt-3">
+    <button class="btn btn-primary" (click)="converter()">Converter</button>
+  </div>
+
+  <div class="col-12 mt-3" *ngIf="fahrenheit !== null && kelvin !== null">
+    <label class="form-label">Fahrenheit (°F)</label>
+    <input type="text" class="form-control" [value]="fahrenheit" readonly>
+  </div>
+
+  <div class="col-12 mt-3" *ngIf="fahrenheit !== null && kelvin !== null">
+    <label class="form-label">Kelvin (K)</label>
+    <input type="text" class="form-control" [value]="kelvin" readonly>
+  </div>
+</div>

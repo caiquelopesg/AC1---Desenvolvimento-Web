@@ -1,0 +1,20 @@
+<div class="row">
+  <div class="col-12">
+    <label class="form-label">Peso (kg)</label>
+    <input type="number" class="form-control" [(ngModel)]="peso">
+  </div>
+
+  <div class="col-12">
+    <label class="form-label">Altura (m)</label>
+    <input type="number" class="form-control" [(ngModel)]="altura" step="0.01">
+  </div>
+
+  <div class="col-12 mt-3">
+    <button class="btn btn-primary" (click)="calcularIMC()">Calcular</button>
+  </div>
+
+  <div class="col-12 mt-3" *ngIf="resultado">
+    <label class="form-label">IMC:</label>
+    <input type="text" class="form-control" [value]="resultado" readonly>
+  </div>
+</div>
